@@ -7,6 +7,9 @@ import FlatList from './screens/FlatList';
 import SectionListScreen from './screens/SectionListScreen';
 import TouchableScreen from './screens/TouchableScreen';
 import ModalDemo from './screens/ModalScreen';
+import PullToRefreshInfinteScrollDemo from './screens/PullToRefreshScreen';
+import ThemeDemo from './screens/ThemeScreen';
+import BasicAnimationDemo from "./screens/BasicAnimation"
 
 export type RootStackParamList = {
   Home: undefined;
@@ -17,6 +20,9 @@ export type RootStackParamList = {
   SectionListDemo: undefined;
   TouchableDemo: undefined;
   ModalDemo: undefined;
+  PullToRefreshInfinteScrollDemo: undefined;
+  ThemeDemo: undefined;
+  BasicAnimationDemo: undefined
 };
 
 const Stack = createStackNavigator<RootStackParamList>();
@@ -31,6 +37,12 @@ const RootNavigator: React.FC = () => {
       <Stack.Screen name="SectionListDemo" component={SectionListScreen} />
       <Stack.Screen name="TouchableDemo" component={TouchableScreen} />
       <Stack.Screen name="ModalDemo" component={ModalDemo} />
+      <Stack.Screen
+        name="PullToRefreshInfinteScrollDemo"
+        component={PullToRefreshInfinteScrollDemo}
+      />
+      <Stack.Screen name="ThemeDemo" component={ThemeDemo} />
+      <Stack.Screen name="BasicAnimationDemo" component={BasicAnimationDemo} />
     </Stack.Navigator>
   );
 };

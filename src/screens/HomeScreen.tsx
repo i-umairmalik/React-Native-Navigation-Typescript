@@ -30,6 +30,23 @@ const topics = [
     title: 'Modal Screen Demo',
     screen: 'ModalDemo',
   },
+  {
+    id: 5,
+    title: 'Pull To Refresh and Infinte Scroll',
+    screen: 'PullToRefreshInfinteScrollDemo',
+  },
+  {
+    id: 6,
+    title: 'Theme Demo',
+    screen: 'ThemeDemo',
+  },
+  
+  {
+    id: 7,
+    title: 'Basic Animation Demo',
+    screen: 'BasicAnimationDemo',
+  },
+  
 ];
 
 type HomeScreenNavigationProp = StackNavigationProp<RootStackParamList, 'Home'>;
@@ -95,3 +112,37 @@ const styles = StyleSheet.create({
   },
 });
 export default HomeScreen;
+
+
+// import React from 'react';
+// import { StyleSheet, Text, View } from 'react-native';
+
+// const ThemeScreen = () => {
+//   return (
+//     <View style={styles.container}>
+//       <Text style={styles.header}>Theme Demo</Text>
+//     </View>
+//   );
+// };
+
+// const styles = StyleSheet.create({
+//   container: {
+//     flex: 1,
+//     padding: 10,
+//   },
+//   header: {
+//     fontSize: 20,
+//     fontWeight: 'bold',
+//   },
+//   item: {
+//     padding: 20,
+//     borderBottomWidth: 1,
+//     borderBottomColor: '#eee',
+//   },
+//   itemText: {
+//     fontSize: 20,
+//     fontWeight: 'bold',
+//   },
+// });
+
+// export default ThemeScreen;
