@@ -40,13 +40,28 @@ const topics = [
     title: 'Theme Demo',
     screen: 'ThemeDemo',
   },
-  
+
   {
     id: 7,
     title: 'Basic Animation Demo',
     screen: 'BasicAnimationDemo',
   },
-  
+
+  {
+    id: 8,
+    title: 'Interpolate Animation Demo',
+    screen: 'InterpolateAnimationScreen',
+  },
+  {
+    id: 9,
+    title: 'Combine Animation Demo',
+    screen: 'CombineAnimationDemo',
+  },
+  {
+    id: 10,
+    title: 'Gesture Animation Demo',
+    screen: 'GestureAnimationDemo',
+  },
 ];
 
 type HomeScreenNavigationProp = StackNavigationProp<RootStackParamList, 'Home'>;
@@ -112,7 +127,6 @@ const styles = StyleSheet.create({
   },
 });
 export default HomeScreen;
-
 
 // import React from 'react';
 // import { StyleSheet, Text, View } from 'react-native';

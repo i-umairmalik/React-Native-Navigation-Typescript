@@ -10,6 +10,9 @@ import ModalDemo from './screens/ModalScreen';
 import PullToRefreshInfinteScrollDemo from './screens/PullToRefreshScreen';
 import ThemeDemo from './screens/ThemeScreen';
 import BasicAnimationDemo from "./screens/BasicAnimation"
+import InterpolateAnimationScreen from "./screens/InterpolateAnimation"
+import CombineAnimationDemo from "./screens/CombineAnimation"
+import GestureAnimationDemo from "./screens/GestureAnimation"
 
 export type RootStackParamList = {
   Home: undefined;
@@ -22,7 +25,10 @@ export type RootStackParamList = {
   ModalDemo: undefined;
   PullToRefreshInfinteScrollDemo: undefined;
   ThemeDemo: undefined;
-  BasicAnimationDemo: undefined
+  BasicAnimationDemo: undefined;
+  InterpolateAnimationScreen: undefined;
+  CombineAnimationDemo: undefined;
+  GestureAnimationDemo: undefined
 };
 
 const Stack = createStackNavigator<RootStackParamList>();
@@ -43,6 +49,9 @@ const RootNavigator: React.FC = () => {
       />
       <Stack.Screen name="ThemeDemo" component={ThemeDemo} />
       <Stack.Screen name="BasicAnimationDemo" component={BasicAnimationDemo} />
+      <Stack.Screen name="InterpolateAnimationScreen" component={InterpolateAnimationScreen} />
+      <Stack.Screen name="CombineAnimationDemo" component={CombineAnimationDemo} />
+      <Stack.Screen name="GestureAnimationDemo" component={GestureAnimationDemo} />
     </Stack.Navigator>
   );
 };
