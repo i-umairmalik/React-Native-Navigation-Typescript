@@ -13,6 +13,9 @@ import BasicAnimationDemo from "./screens/BasicAnimation"
 import InterpolateAnimationScreen from "./screens/InterpolateAnimation"
 import CombineAnimationDemo from "./screens/CombineAnimation"
 import GestureAnimationDemo from "./screens/GestureAnimation"
+import ReanimatedCoreConcepts from "./screens/ReanimatedCoreConcepts"
+import AdvanceReanimatedConcepts from "./screens/AdvanceReanimatedConcepts"
+import GestureReanimatedDemo from "./screens/GestureReanimatedDemo"
 
 export type RootStackParamList = {
   Home: undefined;
@@ -28,7 +31,10 @@ export type RootStackParamList = {
   BasicAnimationDemo: undefined;
   InterpolateAnimationScreen: undefined;
   CombineAnimationDemo: undefined;
-  GestureAnimationDemo: undefined
+  GestureAnimationDemo: undefined;
+  ReanimatedCoreConcepts: undefined;
+  AdvanceReanimatedConcepts: undefined;
+  GestureReanimatedDemo: undefined
 };
 
 const Stack = createStackNavigator<RootStackParamList>();
@@ -52,6 +58,9 @@ const RootNavigator: React.FC = () => {
       <Stack.Screen name="InterpolateAnimationScreen" component={InterpolateAnimationScreen} />
       <Stack.Screen name="CombineAnimationDemo" component={CombineAnimationDemo} />
       <Stack.Screen name="GestureAnimationDemo" component={GestureAnimationDemo} />
+      <Stack.Screen name="ReanimatedCoreConcepts" component={ReanimatedCoreConcepts} />
+      <Stack.Screen name="AdvanceReanimatedConcepts" component={AdvanceReanimatedConcepts} />
+      <Stack.Screen name="GestureReanimatedDemo" component={GestureReanimatedDemo} />
     </Stack.Navigator>
   );
 };

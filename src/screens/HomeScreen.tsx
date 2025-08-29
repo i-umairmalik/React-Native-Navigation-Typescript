@@ -8,6 +8,7 @@ import {
   FlatList,
 } from 'react-native';
 import { RootStackParamList } from '../RootNavigator';
+import { FontAwesome6 } from '@react-native-vector-icons/fontawesome6';
 
 const topics = [
   {
@@ -62,6 +63,21 @@ const topics = [
     title: 'Gesture Animation Demo',
     screen: 'GestureAnimationDemo',
   },
+  {
+    id: 11,
+    title: 'ReanimatedCoreConcepts Animation Demo',
+    screen: 'ReanimatedCoreConcepts',
+  },
+  {
+    id: 11,
+    title: 'AdvanceReanimatedConcepts Animation Demo',
+    screen: 'AdvanceReanimatedConcepts',
+  },
+  {
+    id: 11,
+    title: 'GestureReanimatedDemo Animation Demo',
+    screen: 'GestureReanimatedDemo',
+  },
 ];
 
 type HomeScreenNavigationProp = StackNavigationProp<RootStackParamList, 'Home'>;
@@ -73,6 +89,8 @@ const HomeScreen: React.FC<Props> = ({ navigation }) => {
   return (
     <View style={styles.container}>
       <Text style={styles.text}>HomeScreen</Text>
+      <FontAwesome6 name="comments" />
+
       <Button
         title="Stack Navigation Demo"
         onPress={() => navigation.navigate('StackDemo')}
