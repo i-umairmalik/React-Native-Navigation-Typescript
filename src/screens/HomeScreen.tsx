@@ -69,14 +69,19 @@ const topics = [
     screen: 'ReanimatedCoreConcepts',
   },
   {
-    id: 11,
+    id: 12,
     title: 'AdvanceReanimatedConcepts Animation Demo',
     screen: 'AdvanceReanimatedConcepts',
   },
   {
-    id: 11,
+    id: 13,
     title: 'GestureReanimatedDemo Animation Demo',
     screen: 'GestureReanimatedDemo',
+  },
+  {
+    id: 14,
+    title: 'Reanimated Form Vaidation',
+    screen: 'ReanimatedFormVaidation',
   },
 ];
 

@@ -16,6 +16,7 @@ import GestureAnimationDemo from "./screens/GestureAnimation"
 import ReanimatedCoreConcepts from "./screens/ReanimatedCoreConcepts"
 import AdvanceReanimatedConcepts from "./screens/AdvanceReanimatedConcepts"
 import GestureReanimatedDemo from "./screens/GestureReanimatedDemo"
+import ReanimatedFormVaidation from "./screens/ReanimatedFormValidation"
 
 export type RootStackParamList = {
   Home: undefined;
@@ -34,7 +35,8 @@ export type RootStackParamList = {
   GestureAnimationDemo: undefined;
   ReanimatedCoreConcepts: undefined;
   AdvanceReanimatedConcepts: undefined;
-  GestureReanimatedDemo: undefined
+  GestureReanimatedDemo: undefined;
+  ReanimatedFormVaidation: undefined;
 };
 
 const Stack = createStackNavigator<RootStackParamList>();
@@ -61,6 +63,7 @@ const RootNavigator: React.FC = () => {
       <Stack.Screen name="ReanimatedCoreConcepts" component={ReanimatedCoreConcepts} />
       <Stack.Screen name="AdvanceReanimatedConcepts" component={AdvanceReanimatedConcepts} />
       <Stack.Screen name="GestureReanimatedDemo" component={GestureReanimatedDemo} />
+      <Stack.Screen name="ReanimatedFormVaidation" component={ReanimatedFormVaidation} />
     </Stack.Navigator>
   );
 };
